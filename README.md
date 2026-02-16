@@ -7,7 +7,7 @@ Work/Sys-admin dotfiles managed across many machines.
 Paste this into your terminal to set everything up:
 
 ```bash
-git clone git@github.com:justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
+git clone https://github.com/justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
 ```
 
 ## Recovery (Blow away and fix)
@@ -15,7 +15,7 @@ git clone git@github.com:justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf 
 If things are broken, run this to reset to the latest remote state:
 
 ```bash
-rm -rf ~/.sys-dotfiles && git clone git@github.com:justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
+rm -rf ~/.sys-dotfiles && git clone https://github.com/justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
 ```
 
 ## Setup (Manual)

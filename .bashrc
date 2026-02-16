@@ -1,10 +1,10 @@
 # .bashrc - Sys-admin configuration
 # Shared across many machines
 # Setup One-liner:
-# git clone git@github.com:justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
+# git clone https://github.com/justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
 #
 # Recovery One-liner (Blow away and fix):
-# rm -rf ~/.sys-dotfiles && git clone git@github.com:justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
+# rm -rf ~/.sys-dotfiles && git clone https://github.com/justinkahrs/sys-dotfiles.git ~/.sys-dotfiles && ln -sf ~/.sys-dotfiles/.bashrc ~/.bashrc && source ~/.bashrc
 
 # =======================
 # Environment Variables
